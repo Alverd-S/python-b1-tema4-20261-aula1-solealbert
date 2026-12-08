@@ -53,7 +53,16 @@ Exemple:
 
 def read_and_write():
     # Write here your code
-    pass
+    nom = input("Insert your name: ")
+    edat = int(input("Insert your age: "))
+    with open ('file.txt', 'w') as fw:
+        fw.write(nom)
+        fw.write(str(edat))
+    with open ('file.txt', 'r') as fr:
+        lines = fr.readlines()
+        for line in lines:
+            print (line)
+
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script

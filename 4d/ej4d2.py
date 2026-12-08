@@ -38,7 +38,16 @@ Exemple:
 """
 def create_read_file():
     # Write here your code
-    pass
+    with open ('text_file.txt', 'w') as f:
+        #cadenes = ["Joan", "Perez", "30"]
+        #f.writelines(cadenes)
+        f.write("Joan" + "\n")
+        f.write("Perez" + "\n")
+        f.write("30")
+    with open ('text_file.txt', 'r') as f:
+        lines = f.readlines()
+        for line in lines:
+            print (line)
 
 
 

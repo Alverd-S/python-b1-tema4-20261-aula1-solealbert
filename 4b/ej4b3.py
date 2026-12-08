@@ -83,7 +83,13 @@ def create_list(length_list):
     """
 
     # Write here your code
-    pass
+    if type(length_list) != int or length_list < 0:
+        raise ValueError("The number must be positive") 
+    llista_ram = []
+    for i in range(length_list):
+        llista_ram.append(random.randint(0, 100))
+    resposta = (llista_ram, copy.deepcopy(llista_ram))
+    return resposta
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script

@@ -37,12 +37,21 @@ Exemple:
 
 
 def descending_list_iterator(numbers_list):
-    # Write here your code
-    pass
+    ordenat = []
+    llista = list(numbers_list)
+    for i in range (len(numbers_list)):
+        gran = llista[0]
+        for j in range(1, len(llista)):
+            if llista[j] > gran:
+                gran = llista[j]
+        ordenat.append(gran)
+        llista.remove(gran)
+    return iter(ordenat)
+
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
 
 # numeros = [2, 3, 6, 9, 11, 12, 15, 18]
-# print(list(descending_list_iterator(numeros)))  
+# print(list(descending_list_iterator(numeros)))

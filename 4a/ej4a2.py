@@ -44,8 +44,14 @@ Exemple:
 
 
 def count_fruits(fruits_list):
-    # Write here your code
-    pass
+    fruits_dict = {}
+    for fruita in fruits_list:
+        if not fruita in fruits_dict:
+            fruits_dict[fruita] = 1
+        else:
+            fruits_dict[fruita] = fruits_dict.get(fruita) + 1
+    return fruits_dict
+
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
